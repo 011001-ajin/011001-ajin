@@ -19,26 +19,26 @@ I am a Software Developer focused on building robust mobile applications and dat
 **Mobile & Core Languages**
 
 <p align="left">
-<a href=""><img src="https://skillicons.dev/icons?i=flutter,dart,py,java,cpp,c,html,css,javascrip" /></a>
+<a href="#"><img src="https://skillicons.dev/icons?i=flutter,dart,py,java,cpp,c,html,css,javascrip" /></a>
 </p>
 
 **Data Science & Backend**
 
 <p align="left">
-<a href=""><img src="https://skillicons.dev/icons?i=mysql,firebase,matlab,scikitlearn" /></a>
+<a href="#"><img src="https://skillicons.dev/icons?i=mysql,firebase,matlab,scikitlearn" /></a>
 </p>
 
 **Tools & Environment**
 
 <p align="left">
-<a href=""><img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio" /></a>
-<a href="" target="_blank"><img src="https://antigravity.google/assets/image/antigravity-logo.png" alt="Antigravity" title="Antigravity" height="48" /></a>
+<a href="#"><img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio" /></a>
+<a href="#" target="_blank"><img src="https://antigravity.google/assets/image/antigravity-logo.png" alt="Antigravity" title="Antigravity" height="48" /></a>
 </p>
 
 **Design & Prototyping**
 <p align="left">
-<a href=""><img src="https://skillicons.dev/icons?i=figma,autocad" /></a>
-<a href="" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/canva/canva-original.svg" alt="Canva" title="Canva" height="48" /></a>
+<a href="#"><img src="https://skillicons.dev/icons?i=figma,autocad" /></a>
+<a href="#" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/canva/canva-original.svg" alt="Canva" title="Canva" height="48" /></a>
 </p>
 
 **Competitive Programming**
